@@ -16,7 +16,7 @@ First-Class Honors BSc Computer Science (Data Science) @ Heriot-Watt University
 
 ### 🌱 About Me
 
-I enjoy building **AI, machine learning, and data science systems that go beyond the notebook** — from data engineering and model development to statistical experimentation, evaluation, cloud deployment, and interactive applications.
+I enjoy building **AI, machine learning, and data science systems that go beyond the notebook** - from data engineering and model development to statistical experimentation, evaluation, cloud deployment, and interactive applications.
 
 I'm currently completing my **MSc in Data Science at the University of Mannheim** (expected March 2027), with interests spanning **AI/ML Engineering, Data Science, NLP, LLMs, and applied analytics**.
 
